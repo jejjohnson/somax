@@ -96,7 +96,7 @@ sim = [
     "xarray>=2026.4.0",
     "pyyaml>=6.0.3",
     "dvc>=3.67.1",
-    "loguru>=0.7.3",
+    "loguru>=0.8.0",
 ]
 docs = [
     "mkdocs>=1.6.1",
