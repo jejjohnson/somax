@@ -94,7 +94,7 @@ sim = [
     "cyclopts>=4.25.2",
     "zarr>=3.1.6",
     "xarray>=2026.4.0",
-    "pyyaml>=6.0.3",
+    "pyyaml>=6.0.4",
     "dvc>=3.67.1",
     "loguru>=0.7.3",
 ]
