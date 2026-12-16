@@ -1,5 +1,8 @@
 # somax — Simple Ocean Models in JAX
 
+> [!IMPORTANT]
+> **somax is archived, and its work continues in [sesmax](https://github.com/jejjohnson/sesmax).** The core and the ocean models live there now, in the `sesmax-core` and `sesmax-ocean` packages, and so do the open issues. Start with the [sesmax documentation](https://jejjohnson.github.io/sesmax/). This repository is read-only and stays here as a record.
+
 [![Tests](https://github.com/jejjohnson/somax/actions/workflows/ci.yml/badge.svg)](https://github.com/jejjohnson/somax/actions/workflows/ci.yml)
 [![Lint](https://github.com/jejjohnson/somax/actions/workflows/lint.yml/badge.svg)](https://github.com/jejjohnson/somax/actions/workflows/lint.yml)
 [![codecov](https://codecov.io/gh/jejjohnson/somax/branch/main/graph/badge.svg?token=YGPQQEAK91)](https://codecov.io/gh/jejjohnson/somax)
