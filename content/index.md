@@ -1,5 +1,9 @@
 # somax: Simple Ocean Models in JAX
 
+:::{important} somax is archived
+Its work continues in [sesmax](https://github.com/jejjohnson/sesmax). The core and the ocean models live there now, in the `sesmax-core` and `sesmax-ocean` packages. Start with the [sesmax documentation](https://jejjohnson.github.io/sesmax/).
+:::
+
 **somax** is a model zoo for studying ocean and atmosphere dynamics through simple ODEs and PDEs, built on JAX.
 
 ## Overview
